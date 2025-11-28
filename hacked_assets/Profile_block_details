@@ -1,0 +1,77 @@
+#0
+FileName: Account
+FileNameLengthFlags: 0x47
+CurrentAllocatedBlocks: 1
+TotalAllocatedBlocks: 1
+StartingBlock: 12
+ParentDirectory: Root (-1)
+FileSize: 404
+CreationTime: 1529746808
+ModificationTime: 1529746808
+UnknownBitSet: True
+DirectoryBitSet: False
+
+#1
+FileName: FFFE07D1.gpd
+FileNameLengthFlags: 0x0C
+CurrentAllocatedBlocks: 6
+TotalAllocatedBlocks: 6
+StartingBlock: 17
+ParentDirectory: Root (-1)
+FileSize: 21658
+CreationTime: 196610
+ModificationTime: 863395880
+UnknownBitSet: False
+DirectoryBitSet: False
+
+#2
+FileName: FFFE07D1.fit
+FileNameLengthFlags: 0x0C
+CurrentAllocatedBlocks: 4
+TotalAllocatedBlocks: 4
+StartingBlock: 8
+ParentDirectory: Root (-1)
+FileSize: 13739
+CreationTime: 863397730
+ModificationTime: 863395864
+UnknownBitSet: False
+DirectoryBitSet: False
+
+#3
+FileName: tile_64.png
+FileNameLengthFlags: 0x4B
+CurrentAllocatedBlocks: 1
+TotalAllocatedBlocks: 1
+StartingBlock: 7
+ParentDirectory: Root (-1)
+FileSize: 2562
+CreationTime: 863397730
+ModificationTime: 863397730
+UnknownBitSet: True
+DirectoryBitSet: False
+
+#4
+FileName: tile_32.png
+FileNameLengthFlags: 0x4B
+CurrentAllocatedBlocks: 1
+TotalAllocatedBlocks: 1
+StartingBlock: 11
+ParentDirectory: Root (-1)
+FileSize: 1244
+CreationTime: 863397730
+ModificationTime: 863397730
+UnknownBitSet: True
+DirectoryBitSet: False
+
+#6
+FileName: 5840D7D1.gpd
+FileNameLengthFlags: 0x0C
+CurrentAllocatedBlocks: 4
+TotalAllocatedBlocks: 4
+StartingBlock: 18
+ParentDirectory: Root (-1)
+FileSize: 15670
+CreationTime: 863398061
+ModificationTime: 863395880
+UnknownBitSet: False
+DirectoryBitSet: False
